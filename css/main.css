@@ -38,7 +38,8 @@ p {
 	.container {
 		flex-direction: row;
 		box-shadow: 5px 7px 20px -10px #999;
-		margin-top: 100px;
+		/* margin-top: 100px; */
+		margin-top: 20px;
 	}
 }
 .result {
@@ -191,7 +192,7 @@ p {
 
 .attribution a {
 	color: var(--light-red);
-	background-color: var(--Light-lavender);
+	/* background-color: var(--Light-lavender); */
 }
 
 #lang {
